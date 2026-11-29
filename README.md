@@ -1,6 +1,29 @@
 # state-of-mlops
 List of awesome mlops articles.
 
+## [How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/)
+Date: Nov 24, 2026 <BR>
+Tags: Engineering <BR>
+Company: Uber <BR>
+
+## [What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026](https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026)
+Date: Nov 23, 2026 <BR>
+Tags: Blog <BR>
+Company: Databricks <BR>
+
+## [When Equal Survival Proves Nothing](https://www.fharrell.com/post/trunc/)
+Date: Nov 13, 2026 <BR>
+Tags: Data Science <BR>
+
+## [Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+Date: Nov 23, 2026 <BR>
+Tags: Press Release <BR>
+Company: Anthropic <BR>
+
+## [How Anthropic builds software in 2026 with Katelyn Lesse](https://www.youtube.com/watch?v=9oNvKMd7xJo)
+Date: Nov 26, 2026 <BR>
+Tags: Presentation <BR>
+
 ## [Components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
 Date: Nov 6, 2026 <BR>
 Tags: Engineering <BR>
