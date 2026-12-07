@@ -1,6 +1,71 @@
 # state-of-mlops
 List of awesome mlops articles.
 
+## [Cut self-hosted LLM cost and latency with the distributed KV caching Agent Skill](https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/)
+Date: Nov 20, 2026 <BR>
+Tags: Engineering <BR>
+Company: AWS <BR>
+
+## [The Envoy agentic stack: Routing models, tokens, and MCP](https://cloud.google.com/blog/products/networking/the-envoy-agentic-stack-routing-models-tokens-and-mcp)
+Date: Nov 19, 2026 <BR>
+Tags: Engineering <BR>
+Company: Google Cloud <BR>
+
+## [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a)
+Date: Dec 5, 2026 <BR>
+Tags: Engineering <BR>
+Company: Netflix <BR>
+
+## [Cost-effective AI context extraction from unstructured GCS data](https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data)
+Date: Nov 20, 2026 <BR>
+Tags: Engineering <BR>
+Company: Google Cloud <BR>
+
+## [Lessons from building Sashiko, an agentic code review system](https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system)
+Date: Nov 19, 2026 <BR>
+Tags: Engineering <BR>
+Company: Google Cloud <BR>
+
+## [What’s new in AI infrastructure in November](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month)
+Date: Dec 1, 2026 <BR>
+Tags: Press Release <BR>
+Company: Google Cloud <BR>
+
+## [Govern AI agents for GKE with Agent Gateway](https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway)
+Date: Dec 1, 2026 <BR>
+Tags: Engineering <BR>
+Company: Google Cloud <BR>
+
+## [Verifiable Social Reasoning for LLM Assistants](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/)
+Date: Nov 25, 2026 <BR>
+Tags: Research <BR>
+Company: Google <BR>
+
+## [Resolve AI’s SRE-1 model finds root causes of production alerts as AI agents go on call](https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/)
+Date: Nov 19, 2026 <BR>
+Tags: Engineering <BR>
+Company: Resolve AI <BR>
+
+## [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier/)
+Date: Nov 18, 2026 <BR>
+Tags: Research <BR>
+Company: OpenAI <BR>
+
+## [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/)
+Date: Nov 18, 2026 <BR>
+Tags: Engineering <BR>
+Company: OpenAI <BR>
+
+## [Inkling 2 Mini, Cutting-edge Performance for your Local Setup](https://huggingface.co/blog/inkling2mini)
+Date: Nov 20, 2026 <BR>
+Tags: Blog <BR>
+Company: Hugging Face <BR>
+
+## [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+Date: Dec 1, 2026 <BR>
+Tags: OSS <BR>
+Company: Amazon <BR>
+
 ## [How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/)
 Date: Nov 24, 2026 <BR>
 Tags: Engineering <BR>
