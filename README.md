@@ -1,6 +1,41 @@
 # state-of-mlops
 List of awesome mlops articles.
 
+## [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
+Date: Dec 8, 2026 < BR >
+Tags: Engineering < BR >
+Company: Hugging Face < BR >
+
+## [The Platform Behind 30000 AI-Built Apps at Uber](https://www.uber.com/gb/en/blog/ai-vibe-coding/)
+Date: Dec 10, 2026 < BR >
+Tags: Engineering < BR >
+Company: Uber < BR >
+
+## [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
+Date: Dec 3, 2026 < BR >
+Tags: Engineering < BR >
+Company: Anthropic < BR >
+
+## [agento11y: open source safety and observability for local coding agents by Grafana Labs](https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/)
+Date: Dec 2, 2026 < BR >
+Tags: Engineering, OSS < BR >
+Company: Grafana Labs < BR >
+
+## [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)
+Date: Dec 4, 2026 < BR >
+Tags: Research < BR >
+Company: Google < BR >
+
+## [Building an internal data science agent at Pinterest](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
+Date: Dec 12, 2026 < BR >
+Tags: Engineering < BR >
+Company: Pinterest < BR >
+
+## [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+Date: Dec 9, 2026 < BR >
+Tags: Research < BR >
+Company: Anthropic < BR >
+
 ## [Cut self-hosted LLM cost and latency with the distributed KV caching Agent Skill](https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/)
 Date: Nov 20, 2026 <BR>
 Tags: Engineering <BR>
