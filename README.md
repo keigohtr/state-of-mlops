@@ -1,6 +1,41 @@
 # state-of-mlops
 List of awesome mlops articles.
 
+## [Scoring Coding Agents on Our Own Merged Pull Requests](https://www.uber.com/gb/en/blog/uber-swe-benchmark/)
+Date: Dec 17, 2026 <BR>
+Tags: Engineering, Eval <BR>
+Company: Uber <BR>
+
+## [Generative Recommendation at Netflix with Semantic IDs](https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4)
+Date: Dec 19, 2026 <BR>
+Tags: Engineering, Research <BR>
+Company: Netflix <BR>
+
+## [Choose the right topology for AI agents](https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents)
+Date: Dec 11, 2026 <BR>
+Tags: Engineering <BR>
+Company: Google Cloud <BR>
+
+## [Ensure Safe and Reliable LLM Responses with Opik Guardrails](https://www.comet.com/site/blog/opik-guardrails/)
+Date: Dec 16, 2026 <BR>
+Tags: Engineering, OSS <BR>
+Company: Comet <BR>
+
+## [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
+Date: Dec 9, 2026 <BR>
+Tags: Research <BR>
+Company: Anthropic <BR>
+
+## [Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding](https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding)
+Date: Dec 12, 2026 <BR>
+Tags: Engineering, Research <BR>
+Company: Google Cloud <BR>
+
+## [Rattle](https://github.com/anthropics/rattle)
+Date: Dec, 2026 <BR>
+Tags: Research, OSS <BR>
+Company: Anthropic <BR>
+
 ## [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
 Date: Dec 8, 2026 <BR>
 Tags: Engineering <BR>
